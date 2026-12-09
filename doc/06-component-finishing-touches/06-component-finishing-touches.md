@@ -307,18 +307,18 @@ Take some time to fill them out honestly.
 > complete the portfolio project, how much better (or worse) do you think you
 > understand software development and why?
 
-<!-- TODO: discuss -->
+I think this project gives a very unique experience of building out one system from front to end in its entirety, which is an extremely valuable lesson. I have better appreciation for documentation and those who keep it up to date because it is not easy. It's also made me more confident in creating new components within my own projects outside of class because I know what something that is well put together (as well put together that OSU styles can be) looks like.
 
 > Also, did the portfolio project surface any gaps in your own knowledge of
 > software development. If so, what are those gaps and how did you address them?
 
-<!-- TODO: discuss -->
+I think I didn't fully nail down the parameter modes and the contracts before this project, as while some assignments ask you to write them, they aren't ever tested for in exams and this is the first time where that really matters. I had to look at example interfaces for other OSU components to wrap my head around it and mathematical notation to add my own to my contracts here.
 
 > Finally, as a part of completing the portfolio project, to what extent has
 > your perspective of software development changed, if at all? In other words,
 > is software development something you still enjoy? If not, why not?
 
-<!-- TODO: discuss -->
+Software development is certainly something I still enjoy, and I don't think any project can really change that. I love building out things and being able to see how one possible building block could work in other projects down the line is really interesting. It's given me a greater sense of responsibility for the projects I release to the public in the future.
 
 > One of the challenges of completing the portfolio project is picking up a lot
 > of skills on your own. Some of these skills are, of course, software skills.
@@ -326,25 +326,27 @@ Take some time to fill them out honestly.
 > this process. Therefore, the first question is what skills did you pick up
 > through this process?
 
-<!-- TODO: discuss -->
+I learned how to write accurate, precise, and useful documentation. I learned the importance of layered system design and abstraction. I learned the importance of version control and how to organize information within github.
 
 > The follow-up question is: could you rephrase these skills you picked up
 > as bullet points that you could put on a resume? Try it below.
 
-<!-- TODO: discuss -->
+- Layered System Design
+- Version Control with git/github
+- Documentation Design
 
 > Next, how has working on this project affected your career trajectory?
 > In other words, do you now hate the topic you picked? Or, are you even more
 > interested in it? Both outcomes are valuable to your personal development.
 
-<!-- TODO: discuss -->
+I found Software Development more interesting than before and I am still excited to pursue this field. It has made me consider software development in the more traditional sense as a possible focus for me here at OSU instead of game design, since I am constantly warned at how bad the market is for game development.
 
 > Finally, consider the skills you've picked up and your current career
 > trajectory. What are some things you could do to continue on your
 > career trajectory? Also, who are some mentors you could contact to help
 > you stay on your path?
 
-<!-- TODO: discuss -->
+I for sure will continue putting my best effort into my classes and hopefully provide better ease of access to my projects outside of school, like possible documentation so that I am not locked into being the only developer on all of my code. I would consider you a mentor I could contact, as well as Dr. Morris who I've met with beforehand last year.
 
 ### Changelog
 
