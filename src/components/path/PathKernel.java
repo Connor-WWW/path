@@ -32,7 +32,7 @@ public interface PathKernel extends Standard<Path>, Iterable<Path.Point> {
     void add(int pos, int x, int y);
 
     /**
-     * Removes and returns the point at position {@code pos} pf {@code this}.
+     * Removes and returns the point at position {@code pos} of {@code this}.
      *
      * @param pos
      *            the position at which to remove a point.

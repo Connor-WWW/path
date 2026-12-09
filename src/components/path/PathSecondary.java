@@ -450,6 +450,8 @@ public abstract class PathSecondary implements Path {
      */
     @Override
     public int hashCode() {
+        // Small prime that helps to distribute hashes into buckets.
+        // Java uses this as well.
         final int primeMultiplyBy = 31;
         int code = this.length();
         Iterator<Point> it = this.iterator();
