@@ -1,6 +1,7 @@
-package components.path;
 
+import components.path.Path;
 import components.path.Path.Point;
+import components.path.Path1;
 import components.simplereader.SimpleReader;
 import components.simplereader.SimpleReader1L;
 import components.simplewriter.SimpleWriter;
